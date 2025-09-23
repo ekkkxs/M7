@@ -32,4 +32,3 @@ Prosjektledere og nøkkelpersoner bør trenes i konflikthåndtering og fungere s
 To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt. Et klima der det er trygt å si fra, stille spørsmål og uttrykke uenighet uten frykt for sanksjoner eller andre ubehageligheter, forebygger eskalering.
 Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater.
 
-
