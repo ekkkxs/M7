@@ -1,3 +1,29 @@
+## Strategi for rekrtuttering av prosjektmedlemmer 
+
+For å komme i mål med den digitale medborgerportalen må Erling få inn flere ansatte. Gitt at 
+Erling har veldig begrenset med tid og ressurser er det viktig at han treffer på bemanningen til 
+prosjektgruppen. Det er lett å tenke at man vil ansette den eller de som er best kvalifisert til 
+jobben, men når du står ovenfor en oppgave hvor flere mennesker skal jobbe sammen over tid 
+er det også flere momenter som er viktig å tå i betraktning. En nøkkel til å lykkes i oppstarten 
+av prosjektet er å sette sammen en prosjektgruppe som har visse fellestrekk, som skaper 
+trygghet og tillit, og mangfoldig. Som Jacobsen (2016) påpeker, er prosjekter å forstå som 
+engangsorganisasjoner, altså som midlertidige organisasjoner som krever tydelig organisering 
+for å nå sine mål innenfor en avgrenset tid. I dette prosjektet, hvor målet er å utvikle en digital 
+medborgerportal, innebærer det å balansere ulike fagroller, erfaringer og perspektiver.
+
+Det er selvfølgelig viktig at man er kvalifisert til jobben, men når man skal jobbe sammen 
+med flere er det også andre egenskaper som vil være minst like viktig. Dette er egenskaper 
+som kommunikasjonsevner og samarbeid. I dette tilfellet skal det ansettes folk som skal jobbe 
+sammen i en periode på 15 måneder, da vil det være alfa omega at man evner å jobbe sammen 
+med flere. Et bredt sammensatt team gir tilgang til flere ferdigheter, ressurser og perspektiver. 
+Ifølge Jacobsen (2016) bidrar dette til å øke prosjektets evne til å løse komplekse oppgaver på 
+en effektiv måte. I praksis betyr det å inkludere både tekniske ressurser som utviklere og 
+designers, administrative ressurser som representanter fra kommunal administrasjon og 
+brukerstemmer som innbyggere som skal bruke portalen. Dette samsvarer med prinsippet om 
+at prosjektorganisasjoner (Engangsorganisasjonen) er midlertidige, men må bygges slik at de 
+dekker et mangfold av funksjoner.
+
+
 ## Tillit og gruppedynamikk ##
 
 Det beste for å danne en solid gruppe for å få en oppgave i mål er som regel å finne en sunn balanse mellom både det å være kvalifisert for oppgaven, og det å kunne samarbeide med andre. En måte man kan løse dette på er å sørge for at man ansetter folk med noe lunde lik sosial og demografisk likhet, dette bidrar til at det vil være enklere å danne tillitt fra start, noe som vil hjelpe gruppen både kort- og langsiktig. Dette vil være fordelaktig fordi da får du sammensatt en gruppe mennesker som har relativt likt utgangspunkt, du får på en måte en sunn balanse i gruppen. Det vil f.eks. være vanskeligere for en som er helt ny i yrket å samarbeide med en som går av med pensjon om 6 måneder, eller noen som jobbet kjempemasse med å lage digitale medborgerportaler før, kontra en som kun har jobbet som IT ansvarlig på en barneskole. Samtidig som mangfold er viktig, er det avgjørende at gruppen utvikler fellestrekk og en felles forståelse som kan danne et grunnlag for samarbeid. I følge Jacobsen (2016) og Gjøsund & Huseby (2015/2025) er trygghet og tillit grunnleggende for gode gruppedynamiske prosesser. Det vil si at dersom medlemmer ikke opplever en følelse av tilhørighet, kan det også oppstå subgrupper eller konflikter som svekker prosjektets fremdrift. En rekrutteringsstrategi bør derfor legge vekt på både faglig kompetanse, men også personlige egenskaper som god samarbeidsevne og vilje til å bidra til fellesskapet.
