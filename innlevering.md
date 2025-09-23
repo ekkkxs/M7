@@ -1,3 +1,22 @@
+## Rammer for relasjonelle kontrakter ##
+I et prosjekt, som utviklingen av en digital medborgerportal, er det avgjørende å ha fokus på de tradisjonelle prosjektparametrene tid, kostnad og kvalitet, som kalles for jerntriangelet. Noe som står stødig og fast. Dette er nødvendig for en «fysisk» styring og kontroll, men de gir lite retning for hvordan man faktisk skal samarbeide i et prosjekt. Prosjektgruppen Erling skal lede består av medlemmer som har ulik bakgrunn, interesser, til eksterne eksperter og brukerrepresentanter. For at Erling skal lykkes med denne gruppen, må han vise gruppa tydelige rammer for relasjonelle kontrakter: prinsipper og avtaler som handler om samarbeid, normer og samspill innad i gruppen.
+
+En relasjonell kontrakt kan forstås som et sett med spilleregler som setter fokus på *hvordan* man skal jobbe sammen, kommunisere og bygge gjensidig forståelse. Slike rammer gjør at deltakerne vet hva som forventes av dem, ikke bare i hva de produserer, men hvordan de bidrar til fellesskapet. I boken *«Engangsorganisasjonen» (Jacobsen, Dag Ingvar, kap 4, 2016)* snakker Jacobsen om de fire grunnormene som trengs for at en gruppe skal jobbe bra sammen: **felles skjebne**, **samhold**, **engasjement** og **tillit**.
+
+Det å ha en **felles skjebne** betyr at prosjektgruppen deler ansvaret for sluttresultatet. At gruppa er avhengige av alle medlemmene for å produsere et bra sluttresultat. Hvis noen begynner å gjøre det de føler uten å vise noe interesse i gruppen kan dette føre til at det denne ene personen gjør går på bekostning av gruppen. Det er viktig at alle kan få en gjensidig avhengighet slik at hvis det går bra, så «vinner» de sammen. Hvis det da ikke ender opp med å gå så bra, så har de «tapt» sammen. Det blir ikke fordi noen ikke gadd å gjøre sitt. For at alle skal føle de er på samme vei, så er det viktig at prosjektleder kan utvikle en felles visjon i oppstartsfasen. Gruppemedlemmene vil da oppleve at de andre på gruppen også vil holde det samme fokuset på det samme målet som de selv.
+
+Noe som også er viktig er at gruppen får bygget en kultur der ulikhetene blir til styrkene i gruppen. **Samholdet** som gruppen får når man kan bruke hverandres styrker er med på å gjøre gruppen mer allsidig. Dette gjør at disse relasjonelle kontraktene blir mer implisitte. Gruppen har åpen informasjonsdeling og respekt for de andres roller og støtte i vanskelige situasjoner. Samholdet kan styrkes gjennom felles møtepunkter og sosiale aktiviteter der medlemmene vil få en arena der de kan bli bedre kjent på et mer personlig plan. Når man opplever fellesskap, øker også viljen til å samarbeide effektivt.
+
+For å sikre fremdrift er **engasjement** avgjørende. Hvis noen i gruppen trekker seg tilbake og ikke føler noe eierskap i prosjektet, vil prosjektet mest sannsynlig ikke lykkes like godt. Relasjonelle kontrakter kan og burde da inneholde tydelige forventninger til deltakelse. For eksempel at alle møter forberedt, gir innspill og viser respekt for andres bidrag. Ved å inkludere slike punkter får man et forpliktende rammeverk som gjør at hver enkelt føler seg ansvarlig for helheten.
+
+Midt inni alle disse fire grunnormene ligger **tillit**. Tilliten er grunnmuren i alt som blir gjort. Det er fort at mistenksomhet og usikkerhet slår litt rot når man er i en gruppe med mange ulike interesser. Relasjonelle kontrakter kan da hjelpe med å vektlegge åpen kommunikasjon, forutsigbarhet og respekt. Tilliten bygges ofte gjennom de små handlingene: å holde avtaler, dele informasjon og gi konstruktive tilbakemeldinger. Når medlemmene får tillit til hverandre kan man lettere løse konflikter og finne løsninger sammen.
+
+I tillegg til normene/verdiene bør relasjonelle kontrakter konkretisere praktiske rammer: beslutninger skal tas, hvordan kommunikasjon med prosjekteier skal foregå. Kontrakten trenger ikke være statisk, men kan revideres underveis slik at den speiler erfaringene gruppen gjør.
+
+Når det kommer til forholdet mellom prosjektleder (Erling) og prosjekteier (kommunen) så er det viktig at man har satt tydelige rammer med tanke på kontakt: Hvilke tidspunkt på dagen er «jobbtid»? Vil det ta lang tid før Erling får svar fra kommunen? Når dette ligger «stødig» for begge parter vil prosjektet bli best mulig.
+
+Ved å kombinere det formelle, tradisjonelle prosjektfokuset på jerntriangelet med relasjonelle prinsipper som felles skjebne, samhold, engasjement og tillit, skapes en stødig arbeidskultur. Dette gir prosjektet et sterkt fundament for å nå målene og samtidig skape en positiv opplevelse for alle involverte.
+
 # Proaktive mekanismer for konflikthåndtering i prosjektarbeid
 For å unngå eskalering av konflikter i prosjekter, er det avgjørende å etablere proaktive mekanismer som identifiserer og håndterer uenigheter tidlig. Basert på pedagogiske og psykologiske prinsipper, kan følgende ordninger og fremgangsmåter anbefales:
 
@@ -31,4 +50,5 @@ Prosjektledere og nøkkelpersoner bør trenes i konflikthåndtering og fungere s
 ### Skape et trygt kommunikasjonsklima
 To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt. Et klima der det er trygt å si fra, stille spørsmål og uttrykke uenighet uten frykt for sanksjoner eller andre ubehageligheter, forebygger eskalering.
 Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater.
+
 
