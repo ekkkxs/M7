@@ -1,7 +1,16 @@
-# Oppstartspakke
+## Tillit og gruppedynamikk ##
 
+Det beste for å danne en solid gruppe for å få en oppgave i mål er som regel å finne en sunn balanse mellom både det å være kvalifisert for oppgaven, og det å kunne samarbeide med andre. En måte man kan løse dette på er å sørge for at man ansetter folk med noe lunde lik sosial og demografisk likhet, dette bidrar til at det vil være enklere å danne tillitt fra start, noe som vil hjelpe gruppen både kort- og langsiktig. Dette vil være fordelaktig fordi da får du sammensatt en gruppe mennesker som har relativt likt utgangspunkt, du får på en måte en sunn balanse i gruppen. Det vil f.eks. være vanskeligere for en som er helt ny i yrket å samarbeide med en som går av med pensjon om 6 måneder, eller noen som jobbet kjempemasse med å lage digitale medborgerportaler før, kontra en som kun har jobbet som IT ansvarlig på en barneskole. Samtidig som mangfold er viktig, er det avgjørende at gruppen utvikler fellestrekk og en felles forståelse som kan danne et grunnlag for samarbeid. I følge Jacobsen (2016) og Gjøsund & Huseby (2015/2025) er trygghet og tillit grunnleggende for gode gruppedynamiske prosesser. Det vil si at dersom medlemmer ikke opplever en følelse av tilhørighet, kan det også oppstå subgrupper eller konflikter som svekker prosjektets fremdrift. En rekrutteringsstrategi bør derfor legge vekt på både faglig kompetanse, men også personlige egenskaper som god samarbeidsevne og vilje til å bidra til fellesskapet.
 
-# Det første møtet
+Rekrutteringsstrategi i praksis: Dersom vi skal balansere disse hensynene bør vi dele rekrutteringsstrategien inn i tre steg:
+
+Vi må definere roller og behov. Vi må identifisere hvilke faglige ressurser som er nødvendige.
+Vi må velge medlemmer. Vi må sikre representasjon fra ulike fagområder og brukergrupper.
+Vi må skape felles rammer. Her bør vi legge vekt på introduksjonsmøter og etablering av normer for et godt samarbeid, så både mangfold og fellesskap blir ivaretatt.
+
+## Oppstartspakke ##
+
+### Det første møtet ###
 Det første møtet med gruppen er et av de viktigste møtene gruppen kommer til å ha og relasjonsbygging er essensielt for en engangsorganisasjons evne til å samarbeide. Den bestemte levetiden på 15 måneder gjør at gruppen er en temporær organisasjon med en bestemt levetid, og medlemmenes ulike bakgrunner gjør at det er en heterogen gruppe. Prosjektet har en klar ressursramme på 8 millioner kroner samt et klart mål i å øke innbyggerengasjementet og transparensen i kommunale beslutningsprosesser med 20 % det første året etter lansering. Alle disse faktorene utgjør en engangsorganisasjon (Jacobsen). 
 
 I Tuckmans første fase «forming», møtes medlemmene for å bli kjent med hverandre og for å forstå målet. Lederen har en viktig jobb i denne fasen med å forklare tydelig arbeidsforholdene og målet. I forming fasen skapes grunnmuren for teamarbeidet. Tydelige mål, forståelse av de forskjellige rollenes betydning og rollens viktighet i å nå målet er essensielt. 
