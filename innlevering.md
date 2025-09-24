@@ -29,10 +29,9 @@ dekker et mangfold av funksjoner.
 Det beste for å danne en solid gruppe for å få en oppgave i mål er som regel å finne en sunn balanse mellom både det å være kvalifisert for oppgaven, og det å kunne samarbeide med andre. En måte man kan løse dette på er å sørge for at man ansetter folk med noe lunde lik sosial og demografisk likhet, dette bidrar til at det vil være enklere å danne tillitt fra start, noe som vil hjelpe gruppen både kort- og langsiktig. Dette vil være fordelaktig fordi da får du sammensatt en gruppe mennesker som har relativt likt utgangspunkt, du får på en måte en sunn balanse i gruppen. Det vil f.eks. være vanskeligere for en som er helt ny i yrket å samarbeide med en som går av med pensjon om 6 måneder, eller noen som jobbet kjempemasse med å lage digitale medborgerportaler før, kontra en som kun har jobbet som IT ansvarlig på en barneskole. Samtidig som mangfold er viktig, er det avgjørende at gruppen utvikler fellestrekk og en felles forståelse som kan danne et grunnlag for samarbeid. I følge Jacobsen (2016) og Gjøsund & Huseby (2015/2025) er trygghet og tillit grunnleggende for gode gruppedynamiske prosesser. Det vil si at dersom medlemmer ikke opplever en følelse av tilhørighet, kan det også oppstå subgrupper eller konflikter som svekker prosjektets fremdrift. En rekrutteringsstrategi bør derfor legge vekt på både faglig kompetanse, men også personlige egenskaper som god samarbeidsevne og vilje til å bidra til fellesskapet.
 
 Rekrutteringsstrategi i praksis: Dersom vi skal balansere disse hensynene bør vi dele rekrutteringsstrategien inn i tre steg:
-
-Vi må definere roller og behov. Vi må identifisere hvilke faglige ressurser som er nødvendige.
-Vi må velge medlemmer. Vi må sikre representasjon fra ulike fagområder og brukergrupper.
-Vi må skape felles rammer. Her bør vi legge vekt på introduksjonsmøter og etablering av normer for et godt samarbeid, så både mangfold og fellesskap blir ivaretatt.
+1. Definere roller og behov. Vi må identifisere hvilke faglige ressurser som er nødvendige.
+2. Velge medlemmer. Vi må sikre representasjon fra ulike fagområder og brukergrupper.
+3. Skape felles rammer. Her bør vi legge vekt på introduksjonsmøter og etablering av normer for et godt samarbeid, så både mangfold og fellesskap blir ivaretatt.
 
 ## Oppstartspakke ##
 
@@ -45,35 +44,35 @@ De menneskelige faktorene og sosiale prosesser som tillit, kommunikasjon og konf
 
 Tydelig mål og felles forståelse om rollenes betydning er med på å skape en teamfølelse og styrke samarbeidsevnen, derfor er det viktig med redegjøring av roller og mål i det første møtet. Pseudo-arbeid i form av tre uformelle aktiviteter er skrevet i agendaen. Dette bidrar til konkrete eksempler på hvordan man vil ha det på arbeidsplassen, og gir tid og rom for relasjonsbygging igjennom diskusjon. Det første møtet bør inkludere praktisk informasjon om når, hvor og hvordan teamet skal jobbe sammen. Dette skaper relasjonelle kontrakter som styrker tilliten mellom medlemmene.
 
-# Agenda for «Det første møtet» (70 min)
+## Agenda for «Det første møtet» (70 min)
 
-## Introduksjon og oppstart (10 min)
+### Introduksjon og oppstart (10 min)
 -   Prosjektleder Erling ønsker velkommen
 -   (Presenterer prosjektets mål om å øke innbyggerengasjementet og transparensen i kommunale beslutningsprosesser med 20 % det første året etter lansering.)
 -   (Ressursramme på 8 millioner)
 -   (Tidsramme på 15 måneder)
 -   Alle presenterer seg selv med navn
 
-## Diskusjon om roller og målet i små grupper på 2-3 (15 min)
+### Diskusjon om roller og målet i små grupper på 2-3 (15 min)
 -   Medlemmene skal fortelle hvordan deres rolle kan hjelpe å nå målet
 -   Hvorfor er din rolle viktig? Klargjøre hvorfor de trenger hverandre
 -   Ta det i plenum
 
-## Pseudo- Arbeid i grupper (20 min)
+### Pseudo- Arbeid i grupper (20 min)
 -   Si hva som motiverer dem mest
 -   Fortelle en utfordring til prosjektet og diskuter de med hverandre
 -   Skrive tre ting om godt arbeidsmiljø på post it lapper
 
-## Arbeids form og kommunikasjon (15 min)
+### Arbeids form og kommunikasjon (15 min)
 -   Bli enige om arbeidsverktøy, (GitHub, Word, XL)
 -   Bli enige i hvordan man kontakter hverandre (Discord, Teams eller Messenger)
 -   Avtale møtetidspunkter, (Klokkeslett og Dato)
 -   Avtale hvem man sier ifra til om man ikke kan komme
 
-## Avslutning og oppsummering (10 min)
+### Avslutning og oppsummering (10 min)
 -   Prosjektleder Erling oppsummerer alt
 -   Bestemmer når gruppa møtes neste gang
-## Rammer for relasjonelle kontrakter ##
+### Rammer for relasjonelle kontrakter ##
 I et prosjekt, som utviklingen av en digital medborgerportal, er det avgjørende å ha fokus på de tradisjonelle prosjektparametrene tid, kostnad og kvalitet, som kalles for jerntriangelet. Noe som står stødig og fast. Dette er nødvendig for en «fysisk» styring og kontroll, men de gir lite retning for hvordan man faktisk skal samarbeide i et prosjekt. Prosjektgruppen Erling skal lede består av medlemmer som har ulik bakgrunn, interesser, til eksterne eksperter og brukerrepresentanter. For at Erling skal lykkes med denne gruppen, må han vise gruppa tydelige rammer for relasjonelle kontrakter: prinsipper og avtaler som handler om samarbeid, normer og samspill innad i gruppen.
 
 En relasjonell kontrakt kan forstås som et sett med spilleregler som setter fokus på *hvordan* man skal jobbe sammen, kommunisere og bygge gjensidig forståelse. Slike rammer gjør at deltakerne vet hva som forventes av dem, ikke bare i hva de produserer, men hvordan de bidrar til fellesskapet. I boken *«Engangsorganisasjonen» (Jacobsen, Dag Ingvar, kap 4, 2016)* snakker Jacobsen om de fire grunnormene som trengs for at en gruppe skal jobbe bra sammen: **felles skjebne**, **samhold**, **engasjement** og **tillit**.
@@ -126,7 +125,7 @@ Prosjektledere og nøkkelpersoner bør trenes i konflikthåndtering og fungere s
 To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt. Et klima der det er trygt å si fra, stille spørsmål og uttrykke uenighet uten frykt for sanksjoner eller andre ubehageligheter, forebygger eskalering.
 Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater.
 
-# Planleggingsfellen 
+## Planleggingsfellen 
 For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere seg «S.M.A.R.T.e» mål
 
 **Spesifikke mål:** målsetningen må være detaljrik nok slik at alle deltakende forstår hva det helhetlige målet er ved prosjektet er og at det ikke er noen tvetydighet eller uklarheter.
@@ -141,7 +140,7 @@ For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere s
 
 Det viktigste å starte med er tidsbegrensingen, sett opp en tidslinje fra nå og til sluttdatoen på prosjektet der man også implanterer del-mål underveis for å forbedre arbeidsflyt. Selv om dette gjerne oppfattes som en mer «uproduktiv» start på prosjektet så vil en grundigere planleggingsfase være mer produktivt langsiktig. Planlegging og refleksjon er like viktig å prioritere som handling, man må ta hensyn til risiko og planlegge for variabler slik at man vet hva man skal gjøre hvis man støter på noen av de tenkte problemene underveis. Hva dette kan bety i praksis er at man må ta stilling til viktige/store avgjørelser tidlig planleggingen selv om man da ikke nødvendigvis har etablert nok informasjon. Gode prosjekter er derfor helt avhengig av en god og grundig analyse av usikkerhet og risiko i forkant. Senere i forløpet bør det legges mer vekt på prosjektering, en fase der prosjektideer konkretiseres og forsøkes gjort målbare. Ved å ha en god planleggingsfase vil mye av grunnarbeidet og rammene her allerede være klare, og det vil da være lettere å konkretisere ideene og gjøre de målbare. Om planleggingen er for slavisk vil man bli for stiavhengig og det vil være betraktelig vanskeligere å ta høyde for endringer. Ta til høyde for at det finnes mer enn 1 sti å følge for å nå målet og ta vurderinger underveis av hvilke tilnærminger som passer best for prosjektet.
 
-# Sikring av god kommunikasjon
+## Sikring av god kommunikasjon
 Når en prosjektgruppe består av medlemmer med ulig faglig bakgrunn og ekspertise, så er det avgjørende å legge til rette for tillit. Evnen til å være uenig, samtidig som man respekterer andres faglige vurderinger, er sentralt for et velfungerende samarbeid. Åpen dialog og demokratiske beslutninger må kombineres med et klima der ekspertene ikke opplever å bli overkjørte. Det er det som skiller reelt samarbeid fra kvantitativt hastverk. 
 
 For å sikre god kommunikasjon i gruppen, er det viktig at alle medlemmene føler en tilhørighet. Relasjonsbygging er derfor en essensiell del av samarbeidet. Uformelle sammenkomster og sosiale utflukter kan brukes til å styrke samhold og tillit innenfor gruppen. Jo høyere grad av tillit, desto lettere blir det å håndtere eventuelle uenigheter og konflikter på en konstruktiv måte. 
