@@ -91,39 +91,41 @@ Når det kommer til forholdet mellom prosjektleder (Erling) og prosjekteier (kom
 
 Ved å kombinere det formelle, tradisjonelle prosjektfokuset på jerntriangelet med relasjonelle prinsipper som felles skjebne, samhold, engasjement og tillit, skapes en stødig arbeidskultur. Dette gir prosjektet et sterkt fundament for å nå målene og samtidig skape en positiv opplevelse for alle involverte.
 
-# Proaktive mekanismer for konflikthåndtering i prosjektarbeid
+## Proaktive mekanismer for konflikthåndtering i prosjektarbeid
 For å unngå eskalering av konflikter i prosjekter, er det avgjørende å etablere proaktive mekanismer som identifiserer og håndterer uenigheter tidlig. Basert på pedagogiske og psykologiske prinsipper, kan følgende ordninger og fremgangsmåter anbefales:
 
 ### Tidlig identifisering av konflikter
-Konflikter utvikler seg ofte gradvis, fra faglig uenighet til personifisering og polarisering. Ved å være oppmerksom på tidlige tegn som frustrasjon, misforståelser eller manglende samarbeid så kan man gripe inn før konflikten eskalerer. Regelmessige innsjekkingsmøter og åpne samtaler gir rom for å fange opp slike signaler.
+Konflikter utvikler seg ofte gradvis, fra faglig uenighet til personifisering og polarisering (Gjøsund & Huseby, 2025, s. 198-199). Ved å være oppmerksom på tidlige tegn som frustrasjon, misforståelser eller manglende samarbeid så kan man gripe inn før konflikten eskalerer. Regelmessige innsjekkingsmøter og åpne samtaler gir rom for å fange opp slike signaler. Det er særlig viktig å identifisere om man befinner seg i en reell konflikt eller bare en uenighet, da håndteringen kan være forskjellig (Gjøsund & Huseby, 2025, s. 198).
 
 ### Bruk av refleksjonsspørsmål
-Spørsmål som "Hva er årsaken til konflikten?" og "Hvordan kan god kommunikasjon bidra til å løse den?" kan brukes i teammøter for å fremme selvrefleksjon og forståelse. Dette gir deltakerne mulighet til å sette ord på egne følelser og behov, og bidrar til å avklare misforståelser.
+Spørsmål som "Hva er årsaken til konflikten?" og "Hvordan kan god kommunikasjon bidra til å løse den?" kan brukes i teammøter for å fremme selvrefleksjon og forståelse (Gjøsund & Huseby, 2025, s. 206-207). Dette gir deltakerne mulighet til å sette ord på egne følelser og behov, og bidrar til å avklare misforståelser.
 
 ### Implementering av Gordon-metoden
-Thomas Gordons vinn-vinn-strategi er særlig relevant og den innebærer:
-•	At begge parter uttrykker sine behov og ønsker.
-•	At man bruker jeg-budskap for å unngå anklager og forsvar.
-•	At man samarbeider om å finne løsninger som begge kan akseptere.
+Thomas Gordons vinn-vinn-strategi er særlig relevant og den innebærer (Gjøsund & Huseby, 2025, s. 207):
+- At begge parter uttrykker sine behov og ønsker
+- At man bruker jeg-budskap for å unngå anklager og forsvar
+- At man samarbeider om å finne løsninger som begge kan akseptere
+
 Ved å innføre denne metoden som en standard prosedyre i prosjektarbeid, kan man skape et miljø preget av respekt og gjensidig forståelse.
 
 ### Konfliktløsningsprotokoll
-En strukturert prosess kan følge disse fasene:
-1.	Definere problemet
-2.	Finne mulige løsninger
-3.	Vurdere forslagene
-4.	Velge beste løsning
-5.	Bestemme gjennomføring
-6.	Evaluere resultatet
+En strukturert prosess kan følge disse fasene (Gjøsund & Huseby, 2025, s. 207):
+1. Definere problemet
+2. Finne mulige løsninger
+3. Vurdere forslagene
+4. Velge beste løsning
+5. Bestemme gjennomføring
+6. Evaluere resultatet
 
 Denne modellen sikrer at alle parter blir hørt og at løsningen er gjennomtenkt og bærekraftig.
 
 ### Opplæring og rollemodellering
-Prosjektledere og nøkkelpersoner bør trenes i konflikthåndtering og fungere som gode rollemodeller. Å vise hvordan man håndterer uenighet med respekt og åpenhet, gir et viktig signal til resten av gruppen.
+Prosjektledere og nøkkelpersoner bør trenes i konflikthåndtering og fungere som gode rollemodeller (Gjøsund & Huseby, 2025, s. 206). Å vise hvordan man håndterer uenighet med respekt og åpenhet, gir et viktig signal til resten av gruppen.
 
 ### Skape et trygt kommunikasjonsklima
-To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt. Et klima der det er trygt å si fra, stille spørsmål og uttrykke uenighet uten frykt for sanksjoner eller andre ubehageligheter, forebygger eskalering.
-Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater.
+To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt (Gjøsund & Huseby, 2025, s. 201). Et klima der det er trygt å si fra, stille spørsmål og uttrykke uenighet uten frykt for sanksjoner eller andre ubehageligheter, forebygger eskalering. Dette innebærer blant annet å lytte aktivt til hverandre og å bruke en respektfull tone i all kommunikasjon.
+
+Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater (Gjøsund & Huseby, 2025, s. 198-199).
 
 ## Planleggingsfellen 
 For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere seg «S.M.A.R.T.e» mål
@@ -150,3 +152,7 @@ For, uenigheter er ikke bare uunngåelige i et prosjekt; de er også ønskelige.
 Etter at grunnleggende relasjonsbygging, normalisering av uenighet og gjensidig respekt er etablert, er det avgjørende at hvert teammedlem har en klar forståelse av sin egen rolle og faglige evner. Oppgaveteksten beskriver et tverrfaglig team bestående av eksperter innen alt fra UX-design og digital sikkerhet, samt representanter fra interessegrupper innen brukervennlighet og relevans. Et effektivt samarbeid er avhengig av at aktørene våre respekterer hverandres kompetanse og støtter hverandre i henhold til egen ekspertise. 
 
 Disse avklaringene legger grunnlaget for hva vi annser som en velfungerende *forming*-fase, spsesielt med tankte på kommunikasjon. Dersom prosjektlederen legger vekt på å fremme og vedlikeholde disse verdiene, vil det gi gode rammer for et bærekraftig og godt samarbeid gjennom prosjektet.
+
+## Litteraturliste
+Claude. Sonnet 4.5 (2025, 13. oktober) - Brukt til å skissere uppgaven, og hjelpe med å forstå fagstoff
+Gjøsund, P., & Huseby, R. (2025). To eller flere... Basiskunnskaper i gruppepsykologi (4. utg., 7. oppl.). Cappelen Damm Akademisk.
