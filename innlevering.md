@@ -153,6 +153,6 @@ Etter at grunnleggende relasjonsbygging, normalisering av uenighet og gjensidig 
 
 Disse avklaringene legger grunnlaget for hva vi annser som en velfungerende *forming*-fase, spsesielt med tankte på kommunikasjon. Dersom prosjektlederen legger vekt på å fremme og vedlikeholde disse verdiene, vil det gi gode rammer for et bærekraftig og godt samarbeid gjennom prosjektet.
 
-##Litteraturliste
+## Litteraturliste
 Claude. Sonnet 4.5 (2025, 13. oktober) - Brukt til å skissere uppgaven, og hjelpe med å forstå fagstoff
 Gjøsund, P., & Huseby, R. (2025). To eller flere... Basiskunnskaper i gruppepsykologi (4. utg., 7. oppl.). Cappelen Damm Akademisk.
