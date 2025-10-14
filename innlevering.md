@@ -128,7 +128,7 @@ To-veis kommunikasjon mellom prosjektmedlemmer og ledelse er essensielt (Gjøsun
 Ved å kombinere disse mekanismene kan prosjekter utvikle en robust kultur for tidlig konfliktidentifikasjon og konstruktiv håndtering – noe som ikke bare forebygger eskalering, men også styrker samarbeid og prosjektresultater (Gjøsund & Huseby, 2025, s. 198-199).
 
 ## Planleggingsfellen 
-For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere seg «S.M.A.R.T.e» mål
+For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere seg «S.M.A.R.T.e» mål (Jacobsen, 2016, s. 46-47).
 
 **Spesifikke mål:** målsetningen må være detaljrik nok slik at alle deltakende forstår hva det helhetlige målet er ved prosjektet er og at det ikke er noen tvetydighet eller uklarheter.
 
@@ -141,6 +141,7 @@ For å unngå å havne i planleggingsfellen så er det lurt å tidlig etablere s
 **Tidsbegrensende:** den overordnende tidsrammen er for prosjektet er allerede veldig tydelig. 15 måneder på å ferdigstille hele prosjektet og lansere det. Under den første planleggingsfasen er det viktig å skille mellom objektiv tid (kronologisk tid) og subjektiv tid. Objektiv tid vil da si den målbare tiden (15 måneder), og gjøre tiden til en begrenset resurs. Den subjektive tiden vil da være opplevelsen av tidspresset hver enkelt føler i teamet og vil påvirke medlemmenes handlinger og samhandlinger. 
 
 Det viktigste å starte med er tidsbegrensingen, sett opp en tidslinje fra nå og til sluttdatoen på prosjektet der man også implanterer del-mål underveis for å forbedre arbeidsflyt. Selv om dette gjerne oppfattes som en mer «uproduktiv» start på prosjektet så vil en grundigere planleggingsfase være mer produktivt langsiktig. Planlegging og refleksjon er like viktig å prioritere som handling, man må ta hensyn til risiko og planlegge for variabler slik at man vet hva man skal gjøre hvis man støter på noen av de tenkte problemene underveis. Hva dette kan bety i praksis er at man må ta stilling til viktige/store avgjørelser tidlig planleggingen selv om man da ikke nødvendigvis har etablert nok informasjon. Gode prosjekter er derfor helt avhengig av en god og grundig analyse av usikkerhet og risiko i forkant. Senere i forløpet bør det legges mer vekt på prosjektering, en fase der prosjektideer konkretiseres og forsøkes gjort målbare. Ved å ha en god planleggingsfase vil mye av grunnarbeidet og rammene her allerede være klare, og det vil da være lettere å konkretisere ideene og gjøre de målbare. Om planleggingen er for slavisk vil man bli for stiavhengig og det vil være betraktelig vanskeligere å ta høyde for endringer. Ta til høyde for at det finnes mer enn 1 sti å følge for å nå målet og ta vurderinger underveis av hvilke tilnærminger som passer best for prosjektet.
+(Jacobsen, 2016, s. 48-53).
 
 ## Sikring av god kommunikasjon
 Når en prosjektgruppe består av medlemmer med ulig faglig bakgrunn og ekspertise, så er det avgjørende å legge til rette for tillit. Evnen til å være uenig, samtidig som man respekterer andres faglige vurderinger, er sentralt for et velfungerende samarbeid. Åpen dialog og demokratiske beslutninger må kombineres med et klima der ekspertene ikke opplever å bli overkjørte. Det er det som skiller reelt samarbeid fra kvantitativt hastverk. 
