@@ -147,8 +147,14 @@ Disse avklaringene legger grunnlaget for hva vi anser som en velfungerende *form
 
 ## Referanser
 
+Anthropic. (2025. Claude Sonnet 4.5 [Large language model].
+
+Brukt Claude.ai til å språkvaske teksten, for forbedret flyt, og dobbel sikring av at alle kilder er oppgitt korrekt, og i samme format.
+AI er kun benyttet iht. https://www.uia.no/studier/for-studenter/eksamen/kunstig-intelligens-i-oppgaveskriving.html
+Claude.ai appendix for språkvask: https://claude.ai/share/0f3e6c4b-b117-4ed8-aa7b-658e848dcc07
+
 Gjøsund, P., & Huseby, R. (2025). *To eller flere... Basiskunnskaper i gruppepsykologi* (4. utg.). Cappelen Damm Akademisk.
 
 Jacobsen, D. I. (2016). *Engangsorganisasjonen: Organisering og ledelse av prosjekter*. Fagbokforlaget.
 
-Anthropic. (2025. Claude Sonnet 4.5 [Large language model].
+
